@@ -84,13 +84,18 @@
                   src="{{ caregiver.profile_image.url }}"
                   alt="{{ caregiver.user.get_full_name|default:caregiver.user.username }}"
                   class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                  loading="lazy"
+                  decoding="async"
                 >
               {% else %}
-                <img
-                  src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80"
-                  alt="Sample caregiver portrait"
-                  class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
-                >
+                <div class="flex h-full w-full items-center justify-center bg-gradient-to-br from-teal-50 to-gray-100" role="img" aria-label="Default caregiver avatar">
+                  <span class="grid h-24 w-24 place-items-center rounded-full border border-white bg-white/80 text-teal-dark shadow-sm">
+                    <svg class="h-14 w-14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M20 21a8 8 0 0 0-16 0" />
+                      <circle cx="12" cy="8" r="4" />
+                    </svg>
+                  </span>
+                </div>
               {% endif %}
             </div>
 
