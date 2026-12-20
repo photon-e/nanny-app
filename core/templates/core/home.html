@@ -1,195 +1,92 @@
 {% extends "layout/base.html" %}
-{% block title %}Find Trusted Nannies & Caregivers{% endblock %}
+{% block title %}Find Trusted Nannies & Caregivers | Kinshields{% endblock %}
 
 {% block content %}
-
-<!-- Hero Section -->
-<section class="text-center py-16 bg-gradient-to-b from-white to-off-white">
-  <div class="mb-10 mx-auto max-w-3xl rounded-2xl overflow-hidden shadow-xl border border-gray-200">
-    <img src="/media/{{ 'nanny-mum.jpg' }}" alt="Hero image placeholder" class="w-full h-auto block">
+<section class="relative isolate overflow-hidden rounded-3xl bg-navy text-white shadow-xl">
+  <div class="absolute inset-0 -z-10">
+    <img src="/media/nanny-mum.jpg" alt="A parent sharing a warm moment with their baby" class="h-full w-full object-cover object-center">
+    <div class="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/80 to-navy/20"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-navy/50 via-transparent to-transparent"></div>
   </div>
-  <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-4">
-    Find Trusted Nannies & Caregivers Near You
-  </h1>
-  <p class="mt-3 text-lg text-gray-600 max-w-2xl mx-auto">
-    Safe, verified and professional child care providers ready to help your family thrive.
-  </p>
-
-  <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-    <a href="/signup/family/"
-       class="bg-terracotta hover:bg-terracotta-dark text-white px-8 py-4 rounded-lg text-lg font-semibold shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
-      Find a Caregiver
-    </a>
-
-    <a href="/signup/caregiver/"
-       class="bg-white border-2 border-soft-teal text-soft-teal hover:bg-soft-teal hover:text-white px-8 py-4 rounded-lg text-lg font-semibold shadow-md hover:shadow-lg transition-all">
-      Become a Caregiver
-    </a>
-  </div>
-
-  <p class="mt-6 text-sm text-gray-500">
-    Trusted by families across Nigeria (and growing!)
-  </p>
-</section>
-
-<!-- Trusted by / Partners strip -->
-<section class="py-8 border-y border-gray-200 bg-white/50">
-  <p class="text-center text-sm text-gray-500 mb-6">Trusted by families & organizations</p>
-  <div class="flex flex-wrap justify-center items-center gap-6 md:gap-10">
-    <div class="w-14 h-14 rounded-full bg-soft-teal/15 text-soft-teal flex items-center justify-center shadow-sm" aria-label="Families trust badge">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5-3a2 2 0 00-2-2h-3.28a2 2 0 01-1.42-.59l-.6-.6a2 2 0 00-1.42-.59H8a2 2 0 00-2 2v1m14 5v6a2 2 0 01-2 2H8a2 2 0 01-2-2v-6"/></svg>
-    </div>
-    <div class="w-14 h-14 rounded-full bg-terracotta/15 text-terracotta flex items-center justify-center shadow-sm" aria-label="School partner badge">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422A12.083 12.083 0 0118 15.75c0 1.517-2.686 2.75-6 2.75s-6-1.233-6-2.75c0-1.52.66-2.95 1.84-4.172L12 14z"/></svg>
-    </div>
-    <div class="w-14 h-14 rounded-full bg-soft-teal/15 text-soft-teal flex items-center justify-center shadow-sm" aria-label="Community partner badge">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M18 9a3 3 0 10-6 0v10h6V9zM6 11a3 3 0 100 6h4v-6H6z"/></svg>
-    </div>
-    <div class="w-14 h-14 rounded-full bg-terracotta/15 text-terracotta flex items-center justify-center shadow-sm" aria-label="Corporate partner badge">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l8-4 6 3v15M9 9h.01M9 13h.01M9 17h.01M13 9h.01M13 13h.01M13 17h.01"/></svg>
-    </div>
-  </div>
-</section>
-
-<!-- Stats -->
-<section class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center py-12">
-  <div class="bg-white p-6 shadow-lg rounded-xl border border-gray-100 hover:shadow-xl transition">
-    <h3 class="text-3xl font-bold text-soft-teal">500+</h3>
-    <p class="text-gray-600 mt-2">Verified Nannies</p>
-  </div>
-
-  <div class="bg-white p-6 shadow-lg rounded-xl border border-gray-100 hover:shadow-xl transition">
-    <h3 class="text-3xl font-bold text-soft-teal">1,200+</h3>
-    <p class="text-gray-600 mt-2">Families Served</p>
-  </div>
-
-  <div class="bg-white p-6 shadow-lg rounded-xl border border-gray-100 hover:shadow-xl transition">
-    <h3 class="text-3xl font-bold text-soft-teal">98%</h3>
-    <p class="text-gray-600 mt-2">Satisfaction Rate</p>
-  </div>
-
-  <div class="bg-white p-6 shadow-lg rounded-xl border border-gray-100 hover:shadow-xl transition">
-    <h3 class="text-3xl font-bold text-soft-teal">24/7</h3>
-    <p class="text-gray-600 mt-2">Support</p>
-  </div>
-</section>
-
-<!-- Features -->
-<section class="py-12">
-  <h2 class="text-3xl font-bold text-center mb-8 text-gray-900">Why Families Love Us</h2>
-
-  <div class="grid md:grid-cols-3 gap-6">
-    <div class="bg-white p-6 shadow-lg rounded-xl border border-gray-100 hover:shadow-xl transition overflow-hidden">
-      <div class="aspect-[4/3] -mx-6 -mt-6 mb-4 overflow-hidden">
-        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80" alt="Verified Caregivers" class="w-full h-full object-cover">
-      </div>
-      <h3 class="font-semibold text-lg text-gray-900 mb-2">Verified Caregivers</h3>
-      <p class="text-gray-600">
-        Every caregiver passes identity checks and background screening.
+  <div class="grid min-h-[480px] items-center gap-10 px-6 py-14 sm:px-10 md:px-14 lg:grid-cols-[1.2fr_.8fr] lg:py-20">
+    <div class="max-w-2xl">
+      <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-2 text-sm font-semibold backdrop-blur">
+        <span class="h-2 w-2 rounded-full bg-teal-light"></span>
+        Care you can feel confident about
       </p>
-    </div>
-
-    <div class="bg-white p-6 shadow-lg rounded-xl border border-gray-100 hover:shadow-xl transition overflow-hidden">
-      <div class="aspect-[4/3] -mx-6 -mt-6 mb-4 overflow-hidden">
-        <img src="https://images.unsplash.com/photo-1469571486292-b53601020ec4?auto=format&fit=crop&w=900&q=80" alt="Secure Messaging" class="w-full h-full object-cover">
-      </div>
-      <h3 class="font-semibold text-lg text-gray-900 mb-2">Secure Messaging</h3>
-      <p class="text-gray-600">
-        Chat safely inside the platform before hiring.
+      <h1 class="text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+        Find the right caregiver for your family.
+      </h1>
+      <p class="mt-5 max-w-xl text-lg leading-8 text-white/85">
+        Explore caregiver profiles, review their experience, and connect with people who fit your family’s needs.
       </p>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <a href="{% url 'caregiver_list' %}" class="inline-flex min-h-12 items-center justify-center rounded-xl bg-terracotta px-6 py-3 font-semibold text-white shadow-lg transition hover:bg-terracotta-dark focus:outline-none focus:ring-4 focus:ring-white/40">
+          Browse caregivers
+        </a>
+        <a href="{% url 'family_signup' %}" class="inline-flex min-h-12 items-center justify-center rounded-xl border border-white/60 bg-white/10 px-6 py-3 font-semibold text-white backdrop-blur transition hover:bg-white/20 focus:outline-none focus:ring-4 focus:ring-white/40">
+          Create a family account
+        </a>
+      </div>
+      <p class="mt-5 text-sm text-white/75">Looking for caregiving work? <a href="{% url 'caregiver_signup' %}" class="font-semibold text-white underline decoration-white/60 underline-offset-4 hover:decoration-white">Join as a caregiver</a></p>
     </div>
-
-    <div class="bg-white p-6 shadow-lg rounded-xl border border-gray-100 hover:shadow-xl transition overflow-hidden">
-      <div class="aspect-[4/3] -mx-6 -mt-6 mb-4 overflow-hidden">
-        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80" alt="Smart Matching" class="w-full h-full object-cover">
-      </div>
-      <h3 class="font-semibold text-lg text-gray-900 mb-2">Smart Matching</h3>
-      <p class="text-gray-600">
-        We connect you with caregivers that truly fit your needs.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- How It Works -->
-<section class="py-12">
-  <h2 class="text-3xl font-bold text-center mb-8 text-gray-900">How It Works</h2>
-
-  <div class="grid md:grid-cols-3 gap-6">
-    <div class="bg-white p-6 shadow-lg rounded-xl text-center border border-gray-100 hover:shadow-xl transition overflow-hidden">
-      <div class="aspect-square max-w-[120px] mx-auto mb-4 rounded-lg overflow-hidden border-2 border-soft-teal">
-        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=240&q=80" alt="Create account" class="w-full h-full object-cover">
-      </div>
-      <h4 class="font-semibold mt-2 text-gray-900">Create an Account</h4>
-      <p class="text-gray-600 mt-1">Sign up as a family or caregiver.</p>
-    </div>
-
-    <div class="bg-white p-6 shadow-lg rounded-xl text-center border border-gray-100 hover:shadow-xl transition overflow-hidden">
-      <div class="aspect-square max-w-[120px] mx-auto mb-4 rounded-lg overflow-hidden border-2 border-soft-teal">
-        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=240&q=80" alt="Connect with caregivers" class="w-full h-full object-cover">
-      </div>
-      <h4 class="font-semibold mt-2 text-gray-900">Connect</h4>
-      <p class="text-gray-600 mt-1">Browse caregivers & message them.</p>
-    </div>
-
-    <div class="bg-white p-6 shadow-lg rounded-xl text-center border border-gray-100 hover:shadow-xl transition overflow-hidden">
-      <div class="aspect-square max-w-[120px] mx-auto mb-4 rounded-lg overflow-hidden border-2 border-soft-teal">
-        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=240&q=80" alt="Hire safely" class="w-full h-full object-cover">
-      </div>
-      <h4 class="font-semibold mt-2 text-gray-900">Hire Safely</h4>
-      <p class="text-gray-600 mt-1">Agree on terms & get started.</p>
-    </div>
-  </div>
-</section>
-
-<!-- Testimonials -->
-<section class="py-12">
-  <h2 class="text-3xl font-bold text-center mb-8 text-gray-900">Loved By Families ❤️</h2>
-
-  <div class="grid md:grid-cols-2 gap-6">
-    <div class="bg-white p-6 shadow-lg rounded-xl border border-gray-100 flex gap-4">
-      <div class="flex-shrink-0">
-        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=160&q=80" alt="Sarah" class="w-20 h-20 rounded-full object-cover">
-      </div>
-      <div>
-        <p class="text-gray-700 text-lg italic">
-          "Finding a nanny used to be stressful. Now it takes minutes. Amazing platform!"
-        </p>
-        <p class="mt-4 font-semibold text-gray-900">— Sarah, Abuja</p>
-      </div>
-    </div>
-
-    <div class="bg-white p-6 shadow-lg rounded-xl border border-gray-100 flex gap-4">
-      <div class="flex-shrink-0">
-        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=160&q=80" alt="Musa" class="w-20 h-20 rounded-full object-cover">
-      </div>
-      <div>
-        <p class="text-gray-700 text-lg italic">
-          "I feel safe leaving my kids because everyone here is verified."
-        </p>
-        <p class="mt-4 font-semibold text-gray-900">— Musa, Lagos</p>
+    <div class="hidden lg:block">
+      <div class="ml-auto max-w-sm rounded-2xl border border-white/20 bg-white/10 p-6 shadow-2xl backdrop-blur-md">
+        <p class="text-sm font-semibold uppercase tracking-[.16em] text-teal-light">A clearer way to find care</p>
+        <ul class="mt-5 space-y-4">
+          <li class="flex gap-3"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-teal-light/20 text-teal-light">✓</span><span><strong class="block">Compare profiles</strong><span class="text-sm text-white/75">Review experience and availability.</span></span></li>
+          <li class="flex gap-3"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-teal-light/20 text-teal-light">✓</span><span><strong class="block">Connect in one place</strong><span class="text-sm text-white/75">Message caregivers through Kinshields.</span></span></li>
+          <li class="flex gap-3"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-teal-light/20 text-teal-light">✓</span><span><strong class="block">Stay informed</strong><span class="text-sm text-white/75">Keep booking details easy to find.</span></span></li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Call to Action -->
-<section class="text-center py-16 bg-gradient-to-b from-off-white to-white">
-  <div class="mb-8 max-w-xl mx-auto rounded-2xl overflow-hidden shadow-lg">
-    <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&w=1280&q=80" alt="Family and caregiver together" class="w-full h-auto block">
+<section class="py-16 sm:py-20" aria-labelledby="trust-heading">
+  <div class="mx-auto max-w-3xl text-center">
+    <p class="text-sm font-bold uppercase tracking-[.18em] text-teal-dark">Support at every step</p>
+    <h2 id="trust-heading" class="mt-3 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Make your search feel more manageable</h2>
+    <p class="mx-auto mt-4 max-w-2xl text-lg leading-7 text-gray-600">Find the information you need, talk with caregivers, and keep your family’s care arrangements organized.</p>
   </div>
-  <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-3">Start Your Journey Today</h2>
-  <p class="text-gray-600 mt-2 text-lg">Whether you need care or want to provide it, we've got you.</p>
-
-  <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-    <a href="/signup/family/" class="bg-terracotta hover:bg-terracotta-dark text-white px-8 py-4 rounded-lg text-lg font-semibold shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
-      Get Started
-    </a>
-
-    <a href="/caregivers/" class="bg-white border-2 border-soft-teal text-soft-teal hover:bg-soft-teal hover:text-white px-8 py-4 rounded-lg text-lg font-semibold shadow-md hover:shadow-lg transition-all">
-      Browse Caregivers
-    </a>
+  <div class="mt-10 grid gap-5 md:grid-cols-3">
+    <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+      <span class="grid h-12 w-12 place-items-center rounded-xl bg-teal-50 text-teal-dark" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z"/><path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></svg></span>
+      <h3 class="mt-5 text-xl font-bold text-gray-900">Profiles with useful details</h3>
+      <p class="mt-2 leading-7 text-gray-600">Review caregiver experience, location, availability, and verification progress as you compare options.</p>
+    </article>
+    <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+      <span class="grid h-12 w-12 place-items-center rounded-xl bg-orange-50 text-terracotta" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8M8 14h5m-8 6 3.5-3H18a3 3 0 0 0 3-3V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v14Z"/></svg></span>
+      <h3 class="mt-5 text-xl font-bold text-gray-900">Direct conversations</h3>
+      <p class="mt-2 leading-7 text-gray-600">Ask questions and discuss your family’s needs through the platform’s messaging tools.</p>
+    </article>
+    <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+      <span class="grid h-12 w-12 place-items-center rounded-xl bg-blue-50 text-navy-light" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="16" height="16" rx="2"/><path stroke-linecap="round" d="M8 3v4m8-4v4M4 10h16m-11 4h2m3 0h2m-7 4h2"/></svg></span>
+      <h3 class="mt-5 text-xl font-bold text-gray-900">Bookings in one place</h3>
+      <p class="mt-2 leading-7 text-gray-600">Keep booking information, updates, and service details together in your family dashboard.</p>
+    </article>
   </div>
 </section>
 
+<section class="rounded-3xl border border-gray-200 bg-white px-6 py-12 shadow-sm sm:px-10 sm:py-14" aria-labelledby="steps-heading">
+  <div class="text-center">
+    <p class="text-sm font-bold uppercase tracking-[.18em] text-terracotta">Getting started</p>
+    <h2 id="steps-heading" class="mt-3 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Three steps to get connected</h2>
+  </div>
+  <ol class="mt-10 grid gap-8 md:grid-cols-3">
+    <li class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-navy text-lg font-bold text-white">1</span><div><h3 class="text-lg font-bold text-gray-900">Create your account</h3><p class="mt-2 leading-7 text-gray-600">Join as a family to start looking for care.</p></div></li>
+    <li class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-navy text-lg font-bold text-white">2</span><div><h3 class="text-lg font-bold text-gray-900">Browse and connect</h3><p class="mt-2 leading-7 text-gray-600">Explore profiles and message caregivers about your needs.</p></div></li>
+    <li class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-navy text-lg font-bold text-white">3</span><div><h3 class="text-lg font-bold text-gray-900">Arrange a booking</h3><p class="mt-2 leading-7 text-gray-600">Discuss the details and manage your booking from your dashboard.</p></div></li>
+  </ol>
+</section>
+
+<section class="my-16 overflow-hidden rounded-3xl bg-gradient-to-br from-navy to-navy-dark px-6 py-12 text-center text-white shadow-lg sm:px-10 sm:py-14">
+  <p class="text-sm font-bold uppercase tracking-[.18em] text-teal-light">Your next step starts here</p>
+  <h2 class="mx-auto mt-3 max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">Find care that fits your family.</h2>
+  <p class="mx-auto mt-4 max-w-xl leading-7 text-white/80">Browse available caregivers or create an account to start a conversation.</p>
+  <div class="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
+    <a href="{% url 'caregiver_list' %}" class="inline-flex min-h-12 items-center justify-center rounded-xl bg-terracotta px-6 py-3 font-semibold text-white transition hover:bg-terracotta-dark focus:outline-none focus:ring-4 focus:ring-white/40">Browse caregivers</a>
+    <a href="{% url 'family_signup' %}" class="inline-flex min-h-12 items-center justify-center rounded-xl border border-white/50 px-6 py-3 font-semibold text-white transition hover:bg-white/10 focus:outline-none focus:ring-4 focus:ring-white/40">Join as a family</a>
+  </div>
+</section>
 {% endblock %}
