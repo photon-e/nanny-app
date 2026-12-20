@@ -31,13 +31,34 @@
       .app-shell textarea {
         border: 1px solid #D1D5DB;
         border-radius: 0.5rem;
+        background-color: #fff;
+        color: #1F2937;
+        padding: 0.75rem 1rem;
+        transition: border-color 150ms ease, box-shadow 150ms ease;
       }
+      .app-shell label {
+        display: block;
+        margin-bottom: 0.375rem;
+        color: #374151;
+        font-size: 0.875rem;
+        font-weight: 600;
+      }
+      .app-shell input:not([type="checkbox"]):not([type="radio"]),
+      .app-shell select,
+      .app-shell textarea { width: 100%; }
       .app-shell input:focus,
       .app-shell select:focus,
       .app-shell textarea:focus {
         outline: none;
         box-shadow: 0 0 0 3px rgba(79, 209, 199, 0.25);
         border-color: #4FD1C7;
+      }
+      .app-shell input[type="checkbox"],
+      .app-shell input[type="radio"] {
+        width: auto;
+        padding: 0;
+        border: 0;
+        accent-color: #38B2AC;
       }
     </style>
 </head>
